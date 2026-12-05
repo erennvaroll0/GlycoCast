@@ -1,0 +1,19 @@
+Section,Variable,Value,Count,Missing,Missing (%),Zero-valued (%),Mean,Std,Min,25%,50%,75%,Max
+Cohort overview,Total records,309392,,,,,,,,,,,
+Cohort overview,Number of patients,25,,,,,,,,,,,
+Cohort overview,Training patients,20,,,,,,,,,,,
+Cohort overview,Test patients,5,,,,,,,,,,,
+Cohort overview,Training records,70671,,,,,,,,,,,
+Cohort overview,Test records,238721,,,,,,,,,,,
+Cohort overview,Sampling interval (min),5,,,,,,,,,,,
+Cohort overview,Start date,2018-06-13,,,,,,,,,,,
+Cohort overview,End date,2022-05-18,,,,,,,,,,,
+Cohort overview,Monitored days (sum over patients),1074.3,,,,,,,,,,,
+Cohort overview,Total missing values,0,,,,,,,,,,,
+Descriptive statistics,glucose,,309392.0,0.0,0.0,0.0,141.425,57.086,40.0,99.667,132.0,173.0,444.0
+Descriptive statistics,calories,,309392.0,0.0,0.0,2.33,8.814,6.93,0.0,5.846,6.278,9.193,106.35
+Descriptive statistics,heart_rate,,309392.0,0.0,0.0,0.0,76.99,15.547,32.408,64.93,75.419,85.613,195.615
+Descriptive statistics,steps,,309392.0,0.0,0.0,70.9,30.825,84.981,0.0,0.0,0.0,11.0,842.0
+Descriptive statistics,basal_rate,,309392.0,0.0,0.0,37.32,0.041,0.036,0.0,0.0,0.056,0.066,0.25
+Descriptive statistics,bolus_volume_delivered,,309392.0,0.0,0.0,98.84,0.066,0.755,-3.0,0.0,0.0,0.0,19.8
+Descriptive statistics,carb_input,,309392.0,0.0,0.0,99.14,0.053,1.505,0.0,0.0,0.0,0.0,130.0

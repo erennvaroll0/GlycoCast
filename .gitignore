@@ -1,0 +1,30 @@
+# Local tooling and editor state
+.claude/
+.streamlit/
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets and machine-specific settings
+.env
+*.local.json
+
+# Generated documents (submission report, PDFs, Word lock files)
+*.docx
+*.pdf
+~$*
+
+# Report-only images: institutional branding, and figures already published under assets/
+outputs/figures/igu_logo.png
+outputs/figures/fig1_system_pipeline.png
+outputs/figures/ui1_forecast_calculator.png
+outputs/figures/ui2_patient_monitoring_demo.png
+
+# OS files
+.DS_Store
+Thumbs.db

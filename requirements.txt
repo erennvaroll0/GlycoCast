@@ -1,0 +1,11 @@
+# GlycoCast - tested with Python 3.14
+numpy>=2.0
+pandas>=2.2
+scikit-learn>=1.4    # >=1.4 required: Random Forest native missing-value support
+xgboost>=2.0
+lightgbm>=4.0        # optional; Experiment 3 omits LightGBM if unavailable
+matplotlib>=3.8
+
+# Interactive dashboard (app.py)
+streamlit>=1.40
+plotly>=5.20

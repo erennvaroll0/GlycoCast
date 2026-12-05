@@ -1,0 +1,17 @@
+Horizon,Stratification,Condition,Samples,Share (%),Representative models (Exp 1 / 2 / 3),MAE Exp 1 (mg/dL),MAE Exp 2 (mg/dL),MAE Exp 3 (mg/dL)
+t+30 min,Glucose range at t+H,Hypoglycemia (<70),15202,6.37,Persistence / XGBoost / XGBoost,9.631,10.106,10.125
+t+30 min,Glucose range at t+H,Target range (70-180),180590,75.69,Persistence / XGBoost / XGBoost,12.6,9.582,9.434
+t+30 min,Glucose range at t+H,Hyperglycemia (>180),42809,17.94,Persistence / XGBoost / XGBoost,16.28,11.826,11.58
+t+30 min,Glucose trend over horizon,Rapid fall (< -2 mg/dL/min),1401,0.59,Persistence / XGBoost / XGBoost,73.617,54.029,52.95
+t+30 min,Glucose trend over horizon,Moderate fall (-2 to -1 mg/dL/min),10448,4.38,Persistence / XGBoost / XGBoost,40.04,27.228,26.078
+t+30 min,Glucose trend over horizon,Stable (-1 to +1 mg/dL/min),213214,89.36,Persistence / XGBoost / XGBoost,9.379,7.684,7.691
+t+30 min,Glucose trend over horizon,Moderate rise (+1 to +2 mg/dL/min),11747,4.92,Persistence / XGBoost / XGBoost,39.729,25.359,23.595
+t+30 min,Glucose trend over horizon,Rapid rise (> +2 mg/dL/min),1791,0.75,Persistence / XGBoost / XGBoost,73.07,52.406,50.116
+t+60 min,Glucose range at t+H,Hypoglycemia (<70),15201,6.37,Persistence / XGBoost / LightGBM,19.508,24.73,25.784
+t+60 min,Glucose range at t+H,Target range (70-180),180593,75.69,Persistence / XGBoost / LightGBM,20.578,17.642,17.609
+t+60 min,Glucose range at t+H,Hyperglycemia (>180),42807,17.94,Persistence / XGBoost / LightGBM,29.566,24.873,24.167
+t+60 min,Glucose trend over horizon,Rapid fall (< -2 mg/dL/min),461,0.19,Persistence / XGBoost / LightGBM,136.053,108.868,107.412
+t+60 min,Glucose trend over horizon,Moderate fall (-2 to -1 mg/dL/min),7632,3.2,Persistence / XGBoost / LightGBM,77.803,62.696,61.548
+t+60 min,Glucose trend over horizon,Stable (-1 to +1 mg/dL/min),221740,92.93,Persistence / XGBoost / LightGBM,17.609,15.854,15.934
+t+60 min,Glucose trend over horizon,Moderate rise (+1 to +2 mg/dL/min),8204,3.44,Persistence / XGBoost / LightGBM,77.981,63.04,59.827
+t+60 min,Glucose trend over horizon,Rapid rise (> +2 mg/dL/min),564,0.24,Persistence / XGBoost / LightGBM,137.487,115.978,111.971

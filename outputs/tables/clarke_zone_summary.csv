@@ -1,0 +1,11 @@
+Experiment,Model,Horizon,Representative model,Zone A (%),Zone B (%),Zone C (%),Zone D (%),Zone E (%),Zone A+B (%)
+Experiment 1,Persistence,t+30 min,Yes,85.926,12.589,0.008,1.471,0.005,98.515
+Experiment 1,Ridge,t+30 min,No,85.576,12.114,0.006,2.301,0.003,97.69
+Experiment 3,LightGBM,t+30 min,No,91.088,7.275,0.006,1.628,0.003,98.363
+Experiment 3,Random Forest,t+30 min,No,90.415,7.539,0.006,2.036,0.003,97.954
+Experiment 3,XGBoost,t+30 min,Yes,91.217,7.185,0.005,1.589,0.003,98.402
+Experiment 1,Persistence,t+60 min,Yes,69.1,27.551,0.303,2.933,0.113,96.651
+Experiment 1,Ridge,t+60 min,No,65.646,28.016,0.118,6.181,0.039,93.662
+Experiment 3,LightGBM,t+60 min,Yes,73.0,22.386,0.11,4.467,0.036,95.386
+Experiment 3,Random Forest,t+60 min,No,69.7,24.831,0.123,5.317,0.029,94.531
+Experiment 3,XGBoost,t+60 min,No,73.238,22.37,0.122,4.23,0.041,95.608

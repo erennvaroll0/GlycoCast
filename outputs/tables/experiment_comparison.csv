@@ -1,0 +1,9 @@
+Experiment,Model,Feature set,Number of features,MAE (mg/dL) @ t+30 min,RMSE (mg/dL) @ t+30 min,MAPE (%) @ t+30 min,R2 @ t+30 min,MAE (mg/dL) @ t+60 min,RMSE (mg/dL) @ t+60 min,MAPE (%) @ t+60 min,R2 @ t+60 min
+Experiment 1,Persistence,Current glucose y(t) only,0,13.071,18.974,10.399,0.8652,22.122,31.555,17.684,0.6271
+Experiment 1,Ridge,Current glucose y(t) only,1,13.333,18.715,10.975,0.8688,22.625,30.357,19.388,0.6549
+Experiment 2,Ridge,"Glucose lags, rates of change, 1-h rolling statistics",13,11.274,15.98,9.455,0.9044,21.119,28.321,18.274,0.6996
+Experiment 2,Random Forest,"Glucose lags, rates of change, 1-h rolling statistics",13,10.262,14.971,8.498,0.9161,20.243,27.679,17.244,0.7131
+Experiment 2,XGBoost,"Glucose lags, rates of change, 1-h rolling statistics",13,10.018,14.801,8.246,0.918,19.391,27.196,16.237,0.723
+Experiment 3,Random Forest,"Glucose dynamics + insulin, carbohydrates, activity, time of day",33,10.2,14.828,8.581,0.9177,20.59,27.899,18.145,0.7085
+Experiment 3,XGBoost,"Glucose dynamics + insulin, carbohydrates, activity, time of day",33,9.863,14.624,8.144,0.9199,19.38,27.275,16.196,0.7214
+Experiment 3,LightGBM,"Glucose dynamics + insulin, carbohydrates, activity, time of day",33,10.008,14.776,8.259,0.9182,19.306,26.944,16.367,0.7281

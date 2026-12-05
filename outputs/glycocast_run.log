@@ -1,0 +1,51 @@
+17:43:39 | INFO    | glycocast.main         | === GlycoCast: Time-Series Blood Glucose Forecasting System ===
+17:43:40 | INFO    | glycocast.data         | Loaded 309392 records from 25 patient files (2018-06-13 to 2022-05-18).
+17:43:40 | INFO    | glycocast.data         | Sampling-grid audit: 0 irregular intervals, 0 missing values.
+17:43:40 | INFO    | glycocast.data         | Training cohort (20 patients): HUPA0001P, HUPA0002P, HUPA0003P, HUPA0004P, HUPA0005P, HUPA0006P, HUPA0007P, HUPA0009P, HUPA0010P, HUPA0011P, HUPA0014P, HUPA0015P, HUPA0016P, HUPA0017P, HUPA0018P, HUPA0019P, HUPA0020P, HUPA0021P, HUPA0022P, HUPA0023P
+17:43:40 | INFO    | glycocast.data         | Test cohort (5 patients): HUPA0024P, HUPA0025P, HUPA0026P, HUPA0027P, HUPA0028P
+17:43:40 | INFO    | glycocast.main         | Saved table: dataset_summary.csv (18 rows)
+17:43:40 | INFO    | glycocast.main         | Saved table: patient_summary.csv (25 rows)
+17:43:40 | INFO    | glycocast.features     | Exogenous harmonization: 14 patient-channel corrections applied.
+17:43:40 | INFO    | glycocast.main         | Saved table: exogenous_harmonization_audit.csv (25 rows)
+17:43:40 | INFO    | glycocast.features     | Feature matrix: 308792 rows x 33 predictors (600 boundary rows removed).
+17:43:40 | INFO    | glycocast.experiments  | Training samples: 70191 | Test samples: 238601
+17:43:40 | INFO    | glycocast.experiments  | --- Experiment 1: Naive baselines | Persistence (1 features) ---
+17:43:40 | INFO    | glycocast.experiments  | Exp 1 | Persistence   | t+30 min | MAE  13.07 | RMSE  18.97 | MAPE 10.40% | R2 0.8652 |   0.0s
+17:43:40 | INFO    | glycocast.experiments  | Exp 1 | Persistence   | t+60 min | MAE  22.12 | RMSE  31.56 | MAPE 17.68% | R2 0.6271 |   0.0s
+17:43:40 | INFO    | glycocast.experiments  | --- Experiment 1: Naive baselines | Ridge (1 features) ---
+17:43:41 | INFO    | glycocast.experiments  | Exp 1 | Ridge         | t+30 min | MAE  13.33 | RMSE  18.71 | MAPE 10.98% | R2 0.8688 |   0.3s
+17:43:41 | INFO    | glycocast.experiments  | Exp 1 | Ridge         | t+60 min | MAE  22.63 | RMSE  30.36 | MAPE 19.39% | R2 0.6549 |   0.0s
+17:43:41 | INFO    | glycocast.experiments  | --- Experiment 2: Glucose-only windowed ML | Ridge (13 features) ---
+17:43:41 | INFO    | glycocast.experiments  | Exp 2 | Ridge         | t+30 min | MAE  11.27 | RMSE  15.98 | MAPE  9.46% | R2 0.9044 |   0.0s
+17:43:41 | INFO    | glycocast.experiments  | Exp 2 | Ridge         | t+60 min | MAE  21.12 | RMSE  28.32 | MAPE 18.27% | R2 0.6996 |   0.0s
+17:43:41 | INFO    | glycocast.experiments  | --- Experiment 2: Glucose-only windowed ML | Random Forest (13 features) ---
+17:43:45 | INFO    | glycocast.experiments  | Exp 2 | Random Forest | t+30 min | MAE  10.26 | RMSE  14.97 | MAPE  8.50% | R2 0.9161 |   3.9s
+17:43:48 | INFO    | glycocast.experiments  | Exp 2 | Random Forest | t+60 min | MAE  20.24 | RMSE  27.68 | MAPE 17.24% | R2 0.7131 |   3.7s
+17:43:49 | INFO    | glycocast.experiments  | --- Experiment 2: Glucose-only windowed ML | XGBoost (13 features) ---
+17:43:49 | INFO    | glycocast.experiments  | Exp 2 | XGBoost       | t+30 min | MAE  10.02 | RMSE  14.80 | MAPE  8.25% | R2 0.9180 |   0.7s | rounds 53
+17:43:50 | INFO    | glycocast.experiments  | Exp 2 | XGBoost       | t+60 min | MAE  19.39 | RMSE  27.20 | MAPE 16.24% | R2 0.7230 |   0.4s | rounds 37
+17:43:50 | INFO    | glycocast.experiments  | --- Experiment 3: Multimodal feature-engineered ensemble | Random Forest (33 features) ---
+17:43:57 | INFO    | glycocast.experiments  | Exp 3 | Random Forest | t+30 min | MAE  10.20 | RMSE  14.83 | MAPE  8.58% | R2 0.9177 |   6.8s
+17:44:03 | INFO    | glycocast.experiments  | Exp 3 | Random Forest | t+60 min | MAE  20.59 | RMSE  27.90 | MAPE 18.14% | R2 0.7085 |   6.5s
+17:44:03 | INFO    | glycocast.experiments  | --- Experiment 3: Multimodal feature-engineered ensemble | XGBoost (33 features) ---
+17:44:05 | INFO    | glycocast.experiments  | Exp 3 | XGBoost       | t+30 min | MAE   9.86 | RMSE  14.62 | MAPE  8.14% | R2 0.9199 |   1.5s | rounds 64
+17:44:06 | INFO    | glycocast.experiments  | Exp 3 | XGBoost       | t+60 min | MAE  19.38 | RMSE  27.28 | MAPE 16.20% | R2 0.7214 |   0.9s | rounds 29
+17:44:06 | INFO    | glycocast.experiments  | --- Experiment 3: Multimodal feature-engineered ensemble | LightGBM (33 features) ---
+17:44:07 | INFO    | glycocast.experiments  | Exp 3 | LightGBM      | t+30 min | MAE  10.01 | RMSE  14.78 | MAPE  8.26% | R2 0.9182 |   1.6s | rounds 51
+17:44:09 | INFO    | glycocast.experiments  | Exp 3 | LightGBM      | t+60 min | MAE  19.31 | RMSE  26.94 | MAPE 16.37% | R2 0.7281 |   1.5s | rounds 40
+17:44:09 | INFO    | glycocast.main         | Saved table: experiment_comparison.csv (8 rows)
+17:44:09 | INFO    | glycocast.main         | Saved table: clarke_zone_summary.csv (10 rows)
+17:44:09 | INFO    | glycocast.main         | Saved table: per_patient_metrics.csv (30 rows)
+17:44:09 | INFO    | glycocast.main         | Saved table: error_by_glycemic_condition.csv (16 rows)
+17:44:09 | INFO    | glycocast.main         | Saved table: feature_importance.csv (198 rows)
+17:44:10 | INFO    | glycocast.visualize    | Saved figure: fig1_system_pipeline.png
+17:44:10 | INFO    | glycocast.visualize    | Saved figure: fig2_glucose_distribution.png
+17:44:12 | INFO    | glycocast.visualize    | Saved figure: fig3_correlation_heatmap.png
+17:44:12 | INFO    | glycocast.main         | Saved table: correlation_matrix.csv (24 rows)
+17:44:13 | INFO    | glycocast.visualize    | Saved figure: fig4_exp1_vs_exp3_trajectory.png
+17:44:13 | INFO    | glycocast.main         | Trajectory window: HUPA0027P, 2020-11-24 02:45:00 to 2020-11-26 02:45:00
+17:44:14 | INFO    | glycocast.visualize    | Saved figure: fig5_extra_case_studies.png
+17:44:14 | INFO    | glycocast.main         | Saved table: case_study_summary.csv (4 rows)
+17:44:15 | INFO    | glycocast.visualize    | Saved figure: fig6_feature_importance.png
+17:44:16 | INFO    | glycocast.visualize    | Saved figure: fig7_clarke_error_grid.png
+17:44:16 | INFO    | glycocast.main         | Pipeline completed in 36.4 s. Outputs written to outputs/

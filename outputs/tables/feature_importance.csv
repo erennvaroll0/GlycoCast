@@ -1,0 +1,199 @@
+Model,Horizon,Rank,Feature,Normalized importance
+Random Forest,t+30 min,1,glucose_roc_5,0.298952
+Random Forest,t+30 min,2,glucose_roc_15,0.134734
+Random Forest,t+30 min,3,glucose_roc_30,0.05859
+Random Forest,t+30 min,4,glucose_lag_30,0.039189
+Random Forest,t+30 min,5,glucose_lag_60,0.033993
+Random Forest,t+30 min,6,glucose_lag_15,0.029874
+Random Forest,t+30 min,7,glucose_roll_mean_60,0.027823
+Random Forest,t+30 min,8,insulin_on_board,0.024329
+Random Forest,t+30 min,9,calories_sum_60,0.023722
+Random Forest,t+30 min,10,glucose_acceleration,0.023637
+Random Forest,t+30 min,11,tod_cos,0.021561
+Random Forest,t+30 min,12,glucose_roll_min_60,0.020475
+Random Forest,t+30 min,13,glucose_roll_std_60,0.020405
+Random Forest,t+30 min,14,glucose_roll_max_60,0.020405
+Random Forest,t+30 min,15,heart_rate_mean_30,0.020308
+Random Forest,t+30 min,16,carbs_on_board,0.019213
+Random Forest,t+30 min,17,glucose_lag_5,0.018392
+Random Forest,t+30 min,18,tod_sin,0.018153
+Random Forest,t+30 min,19,basal_mean_60,0.017609
+Random Forest,t+30 min,20,steps_sum_60,0.016005
+Random Forest,t+30 min,21,heart_rate,0.015857
+Random Forest,t+30 min,22,glucose,0.01559
+Random Forest,t+30 min,23,basal_rate,0.013089
+Random Forest,t+30 min,24,steps_sum_30,0.012859
+Random Forest,t+30 min,25,bolus_sum_180,0.010694
+Random Forest,t+30 min,26,carb_sum_180,0.008452
+Random Forest,t+30 min,27,bolus_sum_120,0.008271
+Random Forest,t+30 min,28,bolus_sum_60,0.006942
+Random Forest,t+30 min,29,carb_sum_120,0.006271
+Random Forest,t+30 min,30,steps,0.006117
+Random Forest,t+30 min,31,carb_sum_60,0.004489
+Random Forest,t+30 min,32,carb_input,0.002218
+Random Forest,t+30 min,33,bolus_volume_delivered,0.001779
+Random Forest,t+60 min,1,glucose_roc_5,0.169157
+Random Forest,t+60 min,2,glucose_lag_30,0.07614
+Random Forest,t+60 min,3,glucose_roc_15,0.055813
+Random Forest,t+60 min,4,glucose_roll_mean_60,0.050533
+Random Forest,t+60 min,5,glucose_lag_60,0.049072
+Random Forest,t+60 min,6,glucose_lag_15,0.041566
+Random Forest,t+60 min,7,glucose_roll_min_60,0.039592
+Random Forest,t+60 min,8,tod_cos,0.036158
+Random Forest,t+60 min,9,insulin_on_board,0.035137
+Random Forest,t+60 min,10,calories_sum_60,0.03317
+Random Forest,t+60 min,11,glucose_roll_max_60,0.031282
+Random Forest,t+60 min,12,glucose_roc_30,0.030248
+Random Forest,t+60 min,13,tod_sin,0.029721
+Random Forest,t+60 min,14,heart_rate_mean_30,0.027942
+Random Forest,t+60 min,15,carbs_on_board,0.027123
+Random Forest,t+60 min,16,basal_mean_60,0.024987
+Random Forest,t+60 min,17,steps_sum_60,0.024573
+Random Forest,t+60 min,18,heart_rate,0.023838
+Random Forest,t+60 min,19,glucose,0.023284
+Random Forest,t+60 min,20,glucose_roll_std_60,0.023279
+Random Forest,t+60 min,21,basal_rate,0.021005
+Random Forest,t+60 min,22,glucose_lag_5,0.021
+Random Forest,t+60 min,23,bolus_sum_180,0.017127
+Random Forest,t+60 min,24,steps_sum_30,0.017095
+Random Forest,t+60 min,25,carb_sum_180,0.012788
+Random Forest,t+60 min,26,glucose_acceleration,0.012741
+Random Forest,t+60 min,27,bolus_sum_120,0.012076
+Random Forest,t+60 min,28,carb_sum_120,0.009514
+Random Forest,t+60 min,29,bolus_sum_60,0.009187
+Random Forest,t+60 min,30,carb_sum_60,0.006466
+Random Forest,t+60 min,31,steps,0.00606
+Random Forest,t+60 min,32,bolus_volume_delivered,0.001167
+Random Forest,t+60 min,33,carb_input,0.001162
+XGBoost,t+30 min,1,glucose_roc_5,0.244795
+XGBoost,t+30 min,2,glucose_roc_15,0.0944
+XGBoost,t+30 min,3,glucose_lag_30,0.087708
+XGBoost,t+30 min,4,glucose_lag_15,0.060607
+XGBoost,t+30 min,5,glucose_roll_mean_60,0.038661
+XGBoost,t+30 min,6,glucose_acceleration,0.038481
+XGBoost,t+30 min,7,glucose_roll_max_60,0.03677
+XGBoost,t+30 min,8,glucose_lag_5,0.028645
+XGBoost,t+30 min,9,basal_mean_60,0.026154
+XGBoost,t+30 min,10,carb_input,0.023981
+XGBoost,t+30 min,11,insulin_on_board,0.022578
+XGBoost,t+30 min,12,glucose,0.02104
+XGBoost,t+30 min,13,heart_rate_mean_30,0.019734
+XGBoost,t+30 min,14,glucose_roll_min_60,0.019001
+XGBoost,t+30 min,15,calories_sum_60,0.018795
+XGBoost,t+30 min,16,glucose_lag_60,0.018325
+XGBoost,t+30 min,17,glucose_roc_30,0.015624
+XGBoost,t+30 min,18,bolus_sum_120,0.014136
+XGBoost,t+30 min,19,carb_sum_180,0.013503
+XGBoost,t+30 min,20,heart_rate,0.013456
+XGBoost,t+30 min,21,steps_sum_30,0.013378
+XGBoost,t+30 min,22,basal_rate,0.013063
+XGBoost,t+30 min,23,steps_sum_60,0.013034
+XGBoost,t+30 min,24,tod_cos,0.013025
+XGBoost,t+30 min,25,bolus_sum_180,0.01293
+XGBoost,t+30 min,26,bolus_sum_60,0.012517
+XGBoost,t+30 min,27,steps,0.01112
+XGBoost,t+30 min,28,glucose_roll_std_60,0.011076
+XGBoost,t+30 min,29,carbs_on_board,0.011044
+XGBoost,t+30 min,30,tod_sin,0.009316
+XGBoost,t+30 min,31,bolus_volume_delivered,0.008802
+XGBoost,t+30 min,32,carb_sum_60,0.00798
+XGBoost,t+30 min,33,carb_sum_120,0.00632
+XGBoost,t+60 min,1,glucose_roc_5,0.13263
+XGBoost,t+60 min,2,glucose_lag_15,0.123788
+XGBoost,t+60 min,3,glucose_lag_30,0.123275
+XGBoost,t+60 min,4,glucose_roll_mean_60,0.110799
+XGBoost,t+60 min,5,glucose_roll_min_60,0.066804
+XGBoost,t+60 min,6,glucose_roc_15,0.055609
+XGBoost,t+60 min,7,glucose,0.035835
+XGBoost,t+60 min,8,glucose_roll_max_60,0.030624
+XGBoost,t+60 min,9,glucose_lag_5,0.023733
+XGBoost,t+60 min,10,glucose_lag_60,0.023721
+XGBoost,t+60 min,11,insulin_on_board,0.018444
+XGBoost,t+60 min,12,heart_rate,0.017603
+XGBoost,t+60 min,13,glucose_acceleration,0.017433
+XGBoost,t+60 min,14,calories_sum_60,0.016215
+XGBoost,t+60 min,15,steps_sum_30,0.015543
+XGBoost,t+60 min,16,heart_rate_mean_30,0.014519
+XGBoost,t+60 min,17,bolus_sum_120,0.013743
+XGBoost,t+60 min,18,bolus_sum_60,0.013069
+XGBoost,t+60 min,19,steps_sum_60,0.01304
+XGBoost,t+60 min,20,carb_sum_120,0.012888
+XGBoost,t+60 min,21,glucose_roll_std_60,0.012829
+XGBoost,t+60 min,22,basal_mean_60,0.012734
+XGBoost,t+60 min,23,basal_rate,0.012519
+XGBoost,t+60 min,24,tod_cos,0.0111
+XGBoost,t+60 min,25,bolus_sum_180,0.010939
+XGBoost,t+60 min,26,carb_input,0.009463
+XGBoost,t+60 min,27,bolus_volume_delivered,0.008506
+XGBoost,t+60 min,28,glucose_roc_30,0.008483
+XGBoost,t+60 min,29,tod_sin,0.007437
+XGBoost,t+60 min,30,carb_sum_60,0.007289
+XGBoost,t+60 min,31,steps,0.007014
+XGBoost,t+60 min,32,carb_sum_180,0.006344
+XGBoost,t+60 min,33,carbs_on_board,0.006028
+LightGBM,t+30 min,1,glucose_roc_5,0.514549
+LightGBM,t+30 min,2,glucose_roc_15,0.119878
+LightGBM,t+30 min,3,glucose_lag_30,0.051698
+LightGBM,t+30 min,4,glucose_acceleration,0.044344
+LightGBM,t+30 min,5,glucose_roc_30,0.03525
+LightGBM,t+30 min,6,glucose_lag_15,0.034653
+LightGBM,t+30 min,7,glucose_lag_5,0.024616
+LightGBM,t+30 min,8,glucose_roll_max_60,0.021212
+LightGBM,t+30 min,9,insulin_on_board,0.017561
+LightGBM,t+30 min,10,basal_mean_60,0.015853
+LightGBM,t+30 min,11,glucose_lag_60,0.012915
+LightGBM,t+30 min,12,calories_sum_60,0.012888
+LightGBM,t+30 min,13,heart_rate_mean_30,0.012215
+LightGBM,t+30 min,14,tod_cos,0.010681
+LightGBM,t+30 min,15,glucose_roll_mean_60,0.007712
+LightGBM,t+30 min,16,glucose,0.007243
+LightGBM,t+30 min,17,glucose_roll_std_60,0.006752
+LightGBM,t+30 min,18,basal_rate,0.006564
+LightGBM,t+30 min,19,steps_sum_60,0.005729
+LightGBM,t+30 min,20,tod_sin,0.005694
+LightGBM,t+30 min,21,glucose_roll_min_60,0.005533
+LightGBM,t+30 min,22,heart_rate,0.004114
+LightGBM,t+30 min,23,carbs_on_board,0.003685
+LightGBM,t+30 min,24,bolus_sum_60,0.003311
+LightGBM,t+30 min,25,steps_sum_30,0.003138
+LightGBM,t+30 min,26,carb_input,0.003013
+LightGBM,t+30 min,27,bolus_sum_120,0.002743
+LightGBM,t+30 min,28,bolus_sum_180,0.002703
+LightGBM,t+30 min,29,steps,0.001365
+LightGBM,t+30 min,30,carb_sum_180,0.001175
+LightGBM,t+30 min,31,carb_sum_60,0.000901
+LightGBM,t+30 min,32,carb_sum_120,0.00026
+LightGBM,t+30 min,33,bolus_volume_delivered,5.2e-05
+LightGBM,t+60 min,1,glucose_roc_5,0.338139
+LightGBM,t+60 min,2,glucose_lag_30,0.148072
+LightGBM,t+60 min,3,glucose_lag_15,0.09453
+LightGBM,t+60 min,4,glucose_roc_15,0.051134
+LightGBM,t+60 min,5,glucose_roll_min_60,0.036775
+LightGBM,t+60 min,6,insulin_on_board,0.030501
+LightGBM,t+60 min,7,glucose_lag_60,0.025882
+LightGBM,t+60 min,8,glucose,0.023302
+LightGBM,t+60 min,9,tod_cos,0.022156
+LightGBM,t+60 min,10,calories_sum_60,0.021776
+LightGBM,t+60 min,11,glucose_acceleration,0.020402
+LightGBM,t+60 min,12,basal_mean_60,0.01841
+LightGBM,t+60 min,13,glucose_roll_mean_60,0.017918
+LightGBM,t+60 min,14,glucose_roll_max_60,0.017669
+LightGBM,t+60 min,15,glucose_lag_5,0.016567
+LightGBM,t+60 min,16,basal_rate,0.01528
+LightGBM,t+60 min,17,glucose_roc_30,0.014542
+LightGBM,t+60 min,18,heart_rate,0.014089
+LightGBM,t+60 min,19,steps_sum_60,0.012615
+LightGBM,t+60 min,20,glucose_roll_std_60,0.011944
+LightGBM,t+60 min,21,heart_rate_mean_30,0.009774
+LightGBM,t+60 min,22,tod_sin,0.007967
+LightGBM,t+60 min,23,bolus_sum_180,0.006935
+LightGBM,t+60 min,24,bolus_sum_120,0.006767
+LightGBM,t+60 min,25,bolus_sum_60,0.005556
+LightGBM,t+60 min,26,carb_sum_180,0.003481
+LightGBM,t+60 min,27,steps_sum_30,0.003147
+LightGBM,t+60 min,28,carbs_on_board,0.003109
+LightGBM,t+60 min,29,carb_sum_120,0.000646
+LightGBM,t+60 min,30,carb_input,0.000548
+LightGBM,t+60 min,31,steps,0.000171
+LightGBM,t+60 min,32,bolus_volume_delivered,0.000112
+LightGBM,t+60 min,33,carb_sum_60,8.7e-05

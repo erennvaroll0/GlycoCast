@@ -1,0 +1,26 @@
+Patient,Carbohydrates events,Carbohydrates median entry,Carbohydrates decision,Bolus insulin events,Bolus insulin median entry,Bolus insulin decision
+HUPA0001P,40,3.0,Retained,76,1.55,Retained
+HUPA0002P,12,55.0,Grams -> converted to 10-g servings,51,4.0,Retained
+HUPA0003P,66,7.5,Retained,109,1.8,Retained
+HUPA0004P,20,100.0,Grams -> converted to 10-g servings,45,11.8,Retained
+HUPA0005P,55,2.0,Retained,67,1.5,Retained
+HUPA0006P,37,6.0,Retained,46,4.8,Retained
+HUPA0007P,82,3.0,Retained,89,4.5,Retained
+HUPA0009P,44,1.0,Retained,66,1.55,Retained
+HUPA0010P,42,3.0,Retained,78,0.86,Retained
+HUPA0011P,55,15.0,Retained,0,,Not recorded -> missing
+HUPA0014P,40,4.0,Retained,41,6.0,Retained
+HUPA0015P,0,,Not recorded -> missing,0,,Not recorded -> missing
+HUPA0016P,83,3.0,Retained,91,2.6,Retained
+HUPA0017P,35,5.0,Retained,25,2.0,Retained
+HUPA0018P,0,,Not recorded -> missing,0,,Not recorded -> missing
+HUPA0019P,53,1.0,Binary event flag only -> missing,50,1.0,Binary event flag only -> missing
+HUPA0020P,0,,Not recorded -> missing,7,1.0,Binary event flag only -> missing
+HUPA0021P,23,1.0,Binary event flag only -> missing,23,1.0,Binary event flag only -> missing
+HUPA0022P,68,60.0,Grams -> converted to 10-g servings,103,2.0,Retained
+HUPA0023P,63,6.0,Retained,40,4.0,Retained
+HUPA0024P,14,6.0,Retained,21,3.0,Retained
+HUPA0025P,20,2.75,Retained,130,2.2,Retained
+HUPA0026P,46,4.0,Retained,334,9.0,Retained
+HUPA0027P,1531,3.0,Retained,1876,8.0,Retained
+HUPA0028P,217,3.0,Retained,223,4.0,Retained
